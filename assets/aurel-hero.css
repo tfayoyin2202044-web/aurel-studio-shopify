@@ -1,0 +1,96 @@
+
+
+
+.aurel-hero .banner__content {
+  padding: clamp(2rem, 5vw, 6rem);
+}
+
+
+.aurel-hero .banner__heading {
+  font-size: clamp(3rem, 5.5vw, 6.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  max-width: 10ch;
+  margin-bottom: 1.5rem;
+}
+
+
+.aurel-hero .banner__text {
+  max-width: 42rem;
+  font-size: clamp(1.4rem, 1.5vw, 1.8rem);
+  line-height: 1.6;
+}
+
+
+.aurel-hero .banner__box {
+  max-width: 60rem;
+  padding: clamp(1.5rem, 3vw, 3rem);
+}
+
+
+.aurel-hero .banner__media {
+  overflow: hidden;
+}
+
+.aurel-hero .banner__media img {
+  object-fit: cover;
+  transition: transform 700ms ease;
+}
+
+
+@media (hover: hover) {
+  .aurel-hero:hover .banner__media img {
+    transform: scale(1.025);
+  }
+}
+
+
+.aurel-hero .banner__buttons {
+  margin-top: 2.5rem;
+}
+
+.aurel-hero .banner__buttons .button {
+  min-height: 5rem;
+  padding-inline: 3rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+}
+
+
+@media screen and (max-width: 749px) {
+  .aurel-hero .banner__content {
+    padding: 2rem;
+  }
+
+  .aurel-hero .banner__box {
+    padding: 1.5rem;
+  }
+
+  .aurel-hero .banner__heading {
+    font-size: clamp(3rem, 10vw, 4.5rem);
+    max-width: 12ch;
+  }
+
+  .aurel-hero .banner__text {
+    font-size: 1.4rem;
+  }
+
+  .aurel-hero .banner__buttons {
+    margin-top: 1.8rem;
+  }
+
+  .aurel-hero .banner__buttons .button {
+    min-height: 4.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurel-hero .banner__media img {
+    transition: none;
+  }
+
+  .aurel-hero:hover .banner__media img {
+    transform: none;
+  }
+}

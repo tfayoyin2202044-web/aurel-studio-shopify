@@ -1,0 +1,111 @@
+
+
+.product-card-wrapper {
+  height: 100%;
+}
+
+.product-card-wrapper .card {
+  background: transparent;
+  border: 0;
+}
+
+/* Product imagery */
+.product-card-wrapper .card__inner {
+  overflow: hidden;
+  background: #f3f0eb;
+}
+
+.product-card-wrapper .card__media {
+  overflow: hidden;
+}
+
+.product-card-wrapper .card__media img {
+  object-fit: cover;
+  object-position: center;
+  transition: transform 700ms cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+/* Product information */
+.product-card-wrapper .card__content {
+  padding: 0;
+}
+
+.product-card-wrapper .card__information {
+  padding: 1.4rem 0 0;
+  text-align: left;
+}
+
+.product-card-wrapper .card__heading {
+  font-family: var(--font-body-family);
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+  line-height: 1.45;
+  color: #29231f;
+}
+
+.product-card-wrapper .card-information {
+  margin-top: 0.35rem;
+}
+
+.product-card-wrapper .price {
+  font-size: 1.3rem;
+  letter-spacing: 0.025em;
+  color: #665b52;
+}
+
+.product-card-wrapper .price-item {
+  font-weight: 400;
+}
+
+/* Sale and availability badges */
+.product-card-wrapper .card__badge {
+  margin: 1rem !important;
+}
+
+.product-card-wrapper .badge {
+  border-radius: 0;
+  padding: 0.55rem 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Desktop hover treatment */
+@media screen and (min-width: 990px) {
+  .product-card-wrapper:hover .card__media img {
+    transform: scale(1.035);
+  }
+
+  .product-card-wrapper .card__heading a {
+    text-decoration: none;
+  }
+
+  .product-card-wrapper .card__heading a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.35rem;
+  }
+}
+
+/* Mobile refinements */
+@media screen and (max-width: 749px) {
+  .product-card-wrapper .card__information {
+    padding-top: 1rem;
+  }
+
+  .product-card-wrapper .card__heading {
+    font-size: 1.2rem;
+  }
+
+  .product-card-wrapper .price {
+    font-size: 1.2rem;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .product-card-wrapper .card__media img {
+    transition: none;
+  }
+}

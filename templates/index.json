@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "image_banner": {
@@ -27,35 +36,77 @@
         "button"
       ],
       "settings": {
+        "image": "shopify://shop_images/vogue_1.jpg",
+        "image_2": "shopify://shop_images/vogue_2.jpg",
         "image_overlay_opacity": 40,
         "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
         "image_behavior": "none",
+        "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
+        "show_text_box": false,
         "color_scheme": "scheme-3",
-        "mobile_content_alignment": "center",
         "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
         "show_text_below": false
+      }
+    },
+    "collection_list_W7qP77": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_pmw7Vi": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "new-arrivals"
+          }
+        },
+        "featured_collection_xtaDcW": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "everyday-essentials"
+          }
+        },
+        "featured_collection_Dnkwtd": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "elevated-classics"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_pmw7Vi",
+        "featured_collection_xtaDcW",
+        "featured_collection_Dnkwtd"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "&nbsp;EXPLORE THE COLLECTIONS&nbsp;",
+        "heading_size": "h0",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "featured_collection": {
       "type": "featured-collection",
       "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
-        "description": "",
+        "collection": "everyday-essentials",
+        "products_to_show": 4,
+        "title": "BESTSELLERS",
+        "heading_size": "h1",
+        "description": "<p>Draw Attention to Yourself&nbsp;</p>",
         "show_description": false,
         "description_style": "body",
-        "collection": "all",
-        "products_to_show": 8,
         "columns_desktop": 4,
-        "color_scheme": "scheme-1",
+        "enable_desktop_slider": false,
         "full_width": false,
         "show_view_all": true,
         "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
         "image_ratio": "adapt",
         "image_shape": "default",
         "show_secondary_image": true,
@@ -63,13 +114,99 @@
         "show_rating": false,
         "quick_add": "none",
         "columns_mobile": "2",
+        "swipe_on_mobile": false,
         "padding_top": 44,
         "padding_bottom": 36
+      }
+    },
+    "image_with_text_BLDtqf": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_ik8Uq3": {
+          "type": "heading",
+          "settings": {
+            "heading": "THE ART OF EVERDAY DRESSING",
+            "heading_size": "h1"
+          }
+        },
+        "text_eWBhgK": {
+          "type": "text",
+          "settings": {
+            "text": "<p>AUREL STUDIO believes that great style does not need to be complicated. Our idea is to make everyday dressing stand out with refined quality and effortless comfort.&nbsp;</p>",
+            "text_style": "body"
+          }
+        },
+        "button_PrKiVQ": {
+          "type": "button",
+          "settings": {
+            "button_label": "A SNEAK PEEK INTO OUR BELIEFS",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_ik8Uq3",
+        "text_eWBhgK",
+        "button_PrKiVQ"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/vogue_3.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "zoom-in",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "newsletter_D7qqXg": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_XmbUnd": {
+          "type": "heading",
+          "settings": {
+            "heading": "STAY IN THE KNOW&nbsp;",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_bKUTix": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers on AUREL STUDIO</p>"
+          }
+        },
+        "email_form_fzrjKL": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_XmbUnd",
+        "paragraph_bKUTix",
+        "email_form_fzrjKL"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
       }
     }
   },
   "order": [
     "image_banner",
-    "featured_collection"
+    "collection_list_W7qP77",
+    "featured_collection",
+    "image_with_text_BLDtqf",
+    "newsletter_D7qqXg"
   ]
 }

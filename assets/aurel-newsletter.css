@@ -1,0 +1,92 @@
+
+
+.aurel-newsletter {
+  background: #f8f6f2;
+  padding: 0;
+}
+
+.aurel-newsletter .newsletter__wrapper {
+  background: #f8f6f2;
+  color: #29231f;
+  padding: 7rem 2rem;
+  border: none;
+  box-shadow: none;
+}
+
+.aurel-newsletter h2 {
+  font-size: clamp(2.8rem, 4vw, 4.5rem);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.aurel-newsletter .newsletter__subheading {
+  max-width: 520px;
+  margin: 0 auto 3rem;
+  font-size: 1.45rem;
+  line-height: 1.8;
+  color: #625b54;
+}
+
+.aurel-newsletter .newsletter-form {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.aurel-newsletter .newsletter-form__field-wrapper {
+  max-width: 100%;
+}
+
+.aurel-newsletter .field {
+  border-bottom: 1px solid #8b8177;
+}
+
+.aurel-newsletter .field::before,
+.aurel-newsletter .field::after {
+  box-shadow: none;
+}
+
+.aurel-newsletter .field__input {
+  background: transparent;
+  color: #29231f;
+  font-size: 1.4rem;
+  letter-spacing: 0.04em;
+  padding-left: 0;
+}
+
+.aurel-newsletter .field__label {
+  left: 0;
+  color: #777068;
+  letter-spacing: 0.04em;
+}
+
+.aurel-newsletter .newsletter-form__button {
+  color: #29231f;
+}
+
+.aurel-newsletter .newsletter-form__message {
+  font-size: 1.3rem;
+  margin-top: 1.5rem;
+}
+
+@media screen and (max-width: 749px) {
+  .aurel-newsletter .newsletter__wrapper {
+    padding: 5rem 2rem;
+  }
+
+  .aurel-newsletter h2 {
+    font-size: 2.7rem;
+  }
+
+  .aurel-newsletter .newsletter__subheading {
+    font-size: 1.35rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurel-newsletter * {
+    scroll-behavior: auto;
+  }
+}

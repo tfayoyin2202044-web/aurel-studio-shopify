@@ -1,0 +1,112 @@
+
+<div
+  class="aurel-announcement-slider"
+  data-aurel-slider
+  style="
+    background-color: {{ section.settings.background_color }};
+    color: {{ section.settings.text_color }};
+  "
+>
+  <div class="aurel-announcement-slider__messages" aria-live="polite">
+    {% for block in section.blocks %}
+      <p
+        class="aurel-announcement-slider__message"
+        data-announcement
+        {{ block.shopify_attributes }}
+      >
+        {{ block.settings.message | escape }}
+      </p>
+    {% endfor %}
+  </div>
+
+  <div class="aurel-announcement-slider__controls">
+    <button type="button" data-previous aria-label="Previous announcement">
+      &#8592;
+    </button>
+
+    <button type="button" data-next aria-label="Next announcement">
+      &#8594;
+    </button>
+  </div>
+</div>
+
+<style>
+  .aurel-announcement-slider {
+    padding: 14px 18px;
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  .aurel-announcement-slider__message {
+    display: none;
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+  }
+
+  .aurel-announcement-slider__message:first-child {
+    display: block;
+  }
+
+  .aurel-announcement-slider__controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+  }
+
+  .aurel-announcement-slider__controls button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+  }
+</style>
+
+<script src="{{ 'aurel-announcements.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Aurel Shipping Banner",
+  "settings": [
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background colour",
+      "default": "#F3F0EB"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text colour",
+      "default": "#292622"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "announcement",
+      "name": "Announcement",
+      "settings": [
+        {
+          "type": "text",
+          "id": "message",
+          "label": "Announcement message",
+          "default": "COMPLIMENTARY SHIPPING ON ORDERS OVER $150"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 5,
+  "presets": [
+    {
+      "name": "Aurel Shipping Banner",
+      "blocks": [
+        {
+          "type": "announcement"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

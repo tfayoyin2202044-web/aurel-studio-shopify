@@ -1,0 +1,123 @@
+
+
+:root {
+  --aurel-espresso: #29231f;
+  --aurel-ivory: #f8f6f2;
+  --aurel-taupe: #8b8177;
+  --aurel-border: #e6e0d8;
+}
+
+.aurel-product {
+  background: var(--aurel-ivory);
+}
+
+.aurel-product .product__info-container {
+  max-width: 560px;
+}
+
+.aurel-product .product__title h1,
+.aurel-product .product__title h2 {
+  font-size: clamp(2.6rem, 3vw, 3.8rem);
+  font-weight: 400;
+  letter-spacing: 0.035em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.aurel-product .price {
+  color: var(--aurel-espresso);
+  font-size: 1.8rem;
+  letter-spacing: 0.025em;
+}
+
+.aurel-product .product__description {
+  color: #625b54;
+  font-size: 1.45rem;
+  line-height: 1.9;
+}
+
+.aurel-product .product-form__input input[type="radio"] + label {
+  border: 1px solid var(--aurel-border);
+  border-radius: 0;
+  background: transparent;
+  color: var(--aurel-espresso);
+  min-width: 4.5rem;
+  transition: background 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+
+.aurel-product .product-form__input input[type="radio"]:checked + label {
+  background: var(--aurel-espresso);
+  border-color: var(--aurel-espresso);
+  color: #fff;
+}
+
+.aurel-product .quantity {
+  border-color: var(--aurel-border);
+  border-radius: 0;
+}
+
+.aurel-product .product-form__submit {
+  min-height: 5.4rem;
+  background: var(--aurel-espresso);
+  border: 1px solid var(--aurel-espresso);
+  border-radius: 0;
+  color: #fff;
+  font-size: 1.25rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: background 250ms ease, color 250ms ease;
+}
+
+@media (hover: hover) {
+  .aurel-product .product-form__submit:hover {
+    background: transparent;
+    color: var(--aurel-espresso);
+  }
+}
+
+.aurel-product .shopify-payment-button__button {
+  border-radius: 0;
+  min-height: 5.4rem;
+}
+
+.aurel-product .product__accordion {
+  border-top: 1px solid var(--aurel-border);
+}
+
+.aurel-product .product__accordion:last-child {
+  border-bottom: 1px solid var(--aurel-border);
+}
+
+.aurel-product .accordion__title {
+  color: var(--aurel-espresso);
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.aurel-product .product__media {
+  background: #f0ede7;
+}
+
+@media screen and (max-width: 749px) {
+  .aurel-product .product__title h1,
+  .aurel-product .product__title h2 {
+    font-size: 2.5rem;
+  }
+
+  .aurel-product .product__info-container {
+    max-width: 100%;
+  }
+
+  .aurel-product .product-form__submit {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurel-product *,
+  .aurel-product *::before,
+  .aurel-product *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

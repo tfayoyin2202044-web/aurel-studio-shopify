@@ -1,0 +1,87 @@
+
+.aurel-editorial {
+  background: #f8f6f2;
+}
+
+.aurel-editorial .image-with-text {
+  background: transparent;
+}
+
+.aurel-editorial .image-with-text__media {
+  background: #f0ede7;
+  overflow: hidden;
+}
+
+.aurel-editorial .image-with-text__media img {
+  transition: transform 700ms ease;
+}
+
+@media (hover: hover) {
+  .aurel-editorial .image-with-text__media:hover img {
+    transform: scale(1.025);
+  }
+}
+
+.aurel-editorial .image-with-text__content {
+  background: transparent;
+  padding: clamp(3rem, 6vw, 8rem);
+}
+
+.aurel-editorial .image-with-text__heading {
+  font-size: clamp(2.8rem, 4vw, 4.8rem);
+  font-weight: 400;
+  letter-spacing: 0.07em;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.aurel-editorial .image-with-text__text {
+  font-size: 1.55rem;
+  line-height: 1.8;
+  color: #625b54;
+  letter-spacing: 0.015em;
+}
+
+.aurel-editorial .button {
+  min-height: 5rem;
+  padding-inline: 3rem;
+  background: #29231f;
+  color: #fff;
+  border: 1px solid #29231f;
+  font-size: 1.2rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background 250ms ease, color 250ms ease;
+}
+
+@media (hover: hover) {
+  .aurel-editorial .button:hover {
+    background: transparent;
+    color: #29231f;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .aurel-editorial .image-with-text__content {
+    padding: 3rem 1.5rem;
+  }
+
+  .aurel-editorial .image-with-text__heading {
+    font-size: 2.7rem;
+  }
+
+  .aurel-editorial .image-with-text__text {
+    font-size: 1.4rem;
+  }
+
+  .aurel-editorial .button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurel-editorial .image-with-text__media img,
+  .aurel-editorial .button {
+    transition: none;
+  }
+}
